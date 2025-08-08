@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Exression in Javascript</h1>
+    <button onclick="add()" style="padding: 9px; background-color: green; border-radius: 5px;color: white;">Add</button>
+    <h2>THe addition of 20 and 30 is : <span id="result"></span> </h2>
+
+    <button onclick="sub(30, 20)"
+        style="padding: 9px; background-color: rgb(255, 54, 54); border-radius: 5px;color: white;">subtract</button>
+    <h2>THe subtraction of 20 and 30 is : <span id="result2"></span> </h2>
+
+    <script>
+        function add(){
+            var x = 20
+            var y = 30
+            document.getElementById("result").innerHTML = x + y
+        }
+
+        function sub(a, b) {
+                var sub = a - b
+                document.getElementById("result2").innerHTML = sub
+            }
+
+    </script>
+</body>
+</html>
